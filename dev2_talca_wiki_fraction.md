@@ -1,7 +1,7 @@
 
 # Pour la partie specs/implémentation (TP7)
 
-lien ver le [code de la class Fraction](https://github.com/Ajkll/dev2_tlca_fraction/blob/main/src/module_perso/Fraction.py)
+lien ver le [code de la class Fraction](https://github.com/Ajkll/dev2_tlca_fraction/blob/master/src/module_perso/Fraction.py)
 
 note: J'ai simplement implémenter la version fournit dans le jupyter note book du tp associer , et j'y ai ajouter les méthode speciale __gt__ et __ge__
 
@@ -21,12 +21,12 @@ Des exemples d'utilisations sont présents dans main.py !
 (et indirectement dans les tests unitaire aussi) 
 comme demandez dans les consignes voici un lien vers main.py :  [ici](https://github.com/Ajkll/dev2_tlca_fraction/blob/main/src/main.py)
 
-lien vers la class fraction implémenter et spécifier : [ici](https://github.com/Ajkll/dev2_tlca_fraction/blob/main/src/module_perso/Fraction.py)
+lien vers la class fraction implémenter et spécifier : [ici](https://github.com/Ajkll/dev2_tlca_fraction/blob/master/src/module_perso/Fraction.py)
 
 # Pour la partie validation (TP9) 
 ## Tests des méthodes de la classe Fraction
 
-lien vers le [code de test](https://github.com/Ajkll/dev2_tlca_fraction/blob/main/tests/test_fraction2.py)
+lien vers le [code de test](https://github.com/Ajkll/dev2_tlca_fraction/blob/master/tests/test_fraction2.py)
 
 Voici un tableau détaillant les tests effectués pour chaque méthode de la classe `Fraction`, incluant les préconditions (PRE)(si il y en a) et postconditions (POST) associées 
 : 
