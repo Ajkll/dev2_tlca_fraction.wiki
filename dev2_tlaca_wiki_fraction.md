@@ -262,9 +262,10 @@ pour moi cela attrait à des test d’intégration qui pourrais être ajouter co
 
 Le test coverage, atteins 100%(si on omet que je n'ai pas tester __ge__ et __gt__car cela devenais répétitive et que ces méthode spéciale était en bonus donc pas de tests pour elles) bien que cela ne soit pas en soit un gage de qualité suffisant les tests passe sur tout le code y compris les exceptions qui sont raise dans les tests!
 
-![image](https://github.com/user-attachments/assets/d8754138-b646-4034-858f-c64db7053e9a)
+![image](https://github.com/user-attachments/assets/05e77ee6-4475-4637-8a3e-fe6a8d9449b4)
 
-![image](https://github.com/user-attachments/assets/0efa3e13-3f2d-4ebe-b2f6-cb9a4a3c2452)
+![image](https://github.com/user-attachments/assets/42369f5d-9ece-4a42-bcc6-11ab46f3abb0)
+
 
 
 # vidéos tp7 et tp9
