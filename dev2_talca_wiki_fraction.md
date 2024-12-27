@@ -19,7 +19,7 @@ de la class fraction a savoir que ce n'est pas une surcharge comme définit en c
 
 Des exemples d'utilisations sont présents dans main.py !
 (et indirectement dans les tests unitaire aussi) 
-comme demandez dans les consignes voici un lien vers main.py :  [ici](https://github.com/Ajkll/dev2_tlca_fraction/blob/main/src/main.py)
+comme demandez dans les consignes voici un lien vers main.py :  [ici](https://github.com/Ajkll/dev2_tlca_fraction/blob/master/src/main.py)
 
 lien vers la class fraction implémenter et spécifier : [ici](https://github.com/Ajkll/dev2_tlca_fraction/blob/master/src/module_perso/Fraction.py)
 
