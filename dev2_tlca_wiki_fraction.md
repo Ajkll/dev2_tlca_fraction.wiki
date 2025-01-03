@@ -270,13 +270,11 @@ Le test coverage, atteins 100%(si on omet que je n'ai pas tester __ge__ et __gt_
 
 # vidéos tp7 et tp9
 
-lien vidéo testing :
+lien vidéo testing et lien vidéo Spécifications et implémentation:
 
--  
+- https://youtu.be/PsgfFE-alv8
 
-lien vidéo Spécifications et implémentation
-
--
+- https://youtu.be/0J2wCDwA7v4
 
 
 
